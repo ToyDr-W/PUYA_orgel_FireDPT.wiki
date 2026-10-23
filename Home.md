@@ -111,6 +111,7 @@ Welcome to the PUYA_orgel_FireDPT wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
+- **2026/10/24**: v1.0.1 wiki/Home 工事作業中の告知、wiki/v1.0.0_Proto（旧版専用wiki）作成
 - **2026/10/24**: v1.0.0 （GitHub開始時、安定版） 2026/3/15 「糸魚川に春よ来い 2026」プロジェクト
 
 </details>
