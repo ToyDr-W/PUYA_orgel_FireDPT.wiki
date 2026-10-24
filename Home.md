@@ -113,7 +113,9 @@ Welcome to the PUYA_orgel_FireDPT wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
-- **2026/10/24**: v1.0.1 wiki/Home 工事作業中の告知、wiki/v1.0.0_Proto（旧版専用wiki）作成
+- **2026/10/24**: v1.0.3 `orgel1_4_261018/orgel_FireDPT_F002A_8/main.c及びcnf.bat`を改修 ピン割り当て変更
+- **2026/10/24**: v1.0.2 `orgel1_4_261018/apl_SW_FireDPT`を新版用に改修 IMA-ADPCMに対応
+- **2026/10/24**: v1.0.1 作業中告知、作業用フォルダ `orgel1_4_261018/`を追加、wiki/Homeのフォルダ構成を修正
 - **2026/10/24**: v1.0.0 （GitHub開始時、安定版） 2026/3/15 「糸魚川に春よ来い 2026」プロジェクト
 
 </details>
