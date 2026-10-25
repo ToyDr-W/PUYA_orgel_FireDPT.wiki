@@ -57,9 +57,9 @@ Welcome to the PUYA_orgel_FireDPT wiki!
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-（工事中）
+<img width="60%" alt="orgel_FireDPT_F002A_8" src="https://github.com/user-attachments/assets/300119dc-ea66-4198-84b7-e169788ad8be" />
   <br>
-  <em>▲ orgel_SW_F002A_16_FireDPT_BTL 回路図</em>
+  <em>▲ orgel_FireDPT_F002A_8_BTL 回路図</em>
   <br>
   <br>
 </p>
@@ -69,12 +69,16 @@ Welcome to the PUYA_orgel_FireDPT wiki!
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-（工事中）
+<img width="45%" alt="orgel_F002A_8_BTL (1)" src="https://github.com/user-attachments/assets/29daabcc-8c63-4b0f-9301-9767e27a8333" />
   <br>
   <em>▲ 基板レイアウト例 BTL出力（プリント基板）</em>
   <br>
   <br>
-
+<img width="45%" alt="orgel_F002A_8_BTL (2)" src="https://github.com/user-attachments/assets/76160341-ee72-4e91-8201-4d8adf0235f3" />
+  <br>
+  <em>▲ 基板レイアウト例 BTL出力（プリント基板）</em>
+  <br>
+  <br>
 </p>
 
 ### 💡 プロトタイプでサイレン効果音の再現を試聴
