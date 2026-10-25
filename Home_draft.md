@@ -1,9 +1,11 @@
 Welcome to the PUYA_orgel_FireDPT wiki!
 
+> 💡 **Circuit Schematic Version Notice**
+> 本ページは、オリジナル開発元（名張市つつじが丘おもちゃ病院様）の更新に基づき、**「SPIフラッシュのISP書き込み」対応する最新の 8ピンデバイスと共通のピン割り当て・回路図**を掲載しています。
 > 
 > ※2026年10月24日以前の初期回路（旧プロトタイプ基板など）の情報は、こちらの [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_FireDPT/wiki/v1.0.0_Proto) ページをご参照ください。
 > 
-> *Please refer to the [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_FireDPT/wiki/v1.0.0_Proto) page for early circuit designs and legacy prototype boards used prior to October 20, 2026.
+> *Please refer to the [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_FireDPT/wiki/v1.0.0_Proto) page for early circuit designs and legacy prototype boards used prior to October 24, 2026.
 >
 
 
@@ -81,19 +83,7 @@ Welcome to the PUYA_orgel_FireDPT wiki!
   <br>
 </p>
 
-### 💡 プロトタイプでサイレン効果音の再現を試聴
-<p align="center">
-（工事中）
-  <br>
-  <em>▲ ココをクリックして試聴、「糸魚川に春よ来い 2026」動作確認 ↗</em>
-  <br>
-  <br>
-（工事中）
-  <br>
-  <em>▲ 仮に、コスト計算してみた（2026年10月）</em>
-  <br>
-  <br>
-</p>
+---
 
 ## 🔄 改訂履歴 (Change Log)
 
@@ -101,7 +91,7 @@ Welcome to the PUYA_orgel_FireDPT wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
-- **2026/10/25**: v1.0.4 新版の回路図・基板レイアウト例を追加更新 作業中案内を削除
+- **2026/10/25**: v1.0.4 新版の回路図・基板レイアウト例を追加更新 評価版として公開、作業中案内を削除
 - **2026/10/24**: v1.0.3 `orgel1_4_261018/orgel_FireDPT_F002A_8/main.c及びcnf.bat`を改修 ピン割り当て変更
 - **2026/10/24**: v1.0.2 `orgel1_4_261018/apl_SW_FireDPT`を新版用に改修 IMA-ADPCMに対応
 - **2026/10/24**: v1.0.1 作業中告知、作業用フォルダ `orgel1_4_261018/`を追加、wiki/Homeのフォルダ構成を修正
