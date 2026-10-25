@@ -1,14 +1,12 @@
 Welcome to the PUYA_orgel_FireDPT wiki!
 
-> ⚙️ **Under Construction / 回路図・基板改訂中**
+> 💡 **Circuit Schematic Version Notice**
+> 本ページは、オリジナル開発元（名張市つつじが丘おもちゃ病院様）の更新に基づき、**「SPIフラッシュのISP書き込み」対応する最新の 8ピンデバイスと共通のピン割り当て・回路図**を掲載しています。
 > 
-> **本ページは現在、最新版へのアップデート作業中です。**
+> ※2026年10月24日以前の初期回路（旧プロトタイプ基板など）の情報は、こちらの [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_FireDPT/wiki/v1.0.0_Proto) ページをご参照ください。
 > 
-> 初版リリース `v1.0.0-Proto` にてダウンロードzip(2.7MB)を公開しました。
-> ただいま工事中。オリジナル開発元の機能追加に追従するため、ピン割り当ての整理および回路図の修正を行っています。当方での移行作業完了まで、今しばらくお待ちください。
-> なおプロトタイプ基板で動作確認済の情報については、[コチラの（旧型）専用wikiページ](https://github.com/ToyDr-W/PUYA_orgel_FireDPT/wiki/v1.0.0_Proto) をご参照ください。
-> 
-> 
+> *Please refer to the [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_FireDPT/wiki/v1.0.0_Proto) page for early circuit designs and legacy prototype boards used prior to October 24, 2026.
+>
 
 
 # 🧸 PY32F002Aマイコン搭載 電子オルゴール基板 (PUYA_orgel_FireDPT)
@@ -33,6 +31,21 @@ Welcome to the PUYA_orgel_FireDPT wiki!
 
 ---
 
+> [!NOTE]
+> ### 📥 最新データのダウンロードについて（v1.2.0正式リリースまで）
+> 現在は評価版として位置付け、バグ修正等の最終調整中のため、正式な「Release」での公開は行っていません。2週間ほど様子を見て、安定後に **v1.2.0（安定版）** としてリリース予定です。
+> 
+> 最新の回路図やプログラム一式をお使いになりたい方は、お手数ですが一度リポジトリ（トップページ）の **[Code（コード）] タブ** に戻り、緑色の **[Code] ボタン ➔ [Download ZIP]** から最新データをダウンロードしてご利用ください。
+>
+> ---
+>
+> ### 📥 Downloading the Latest Data (Prior to v1.2.0 Official Release)
+> This project is currently undergoing final adjustments. We plan to officially release **v1.2.0 (Stable version)** in about two weeks.
+> 
+> To use the latest circuits and source code now, please go back to the (Repository Top) **[Code] tab**, and click the green **[Code] button ➔ [Download ZIP]** to download the latest files directly.
+
+---
+
 ## 📂 リポジトリの構成 (格納ファイル案内)
 
 本リポジトリには、開発元である `orgel1_4` パッケージをベースとした以下のプログラムおよび設計データが格納されています。
@@ -40,8 +53,6 @@ Welcome to the PUYA_orgel_FireDPT wiki!
 | フォルダ・ファイル名 | 内容説明 | 主要な格納ファイル・要素 |
 | :---- | :--- | :--- |
 | **orgel1_4_261018** | PUYA電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ（新）、共通ファイルはビルド中に自動インクルードされるファイルあり要注意
-|  |  |  |
-| **orgel1_4_251230** | PUYA電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ（旧）、共通ファイルはビルド中に自動インクルードされるファイルあり要注意
 | ├── **orgel_SW_F002A_16_FireDPT/** | 8ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
 | ├── **Include/** | 共通のインクルード定義ファイル群 | 各種ヘッダーファイル（`.h`） |
 | └── **tool_voice/** | 音声データの変換・処理用ツール群 | `txt2asm`、`txt2c`、`wav2hex`、`wav2txt` 等と出力（Release） |
@@ -63,14 +74,9 @@ Welcome to the PUYA_orgel_FireDPT wiki!
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-<img width="45%" alt="oregl_F002A_8_FireDPT_BTL" src="https://github.com/user-attachments/assets/cf6de351-ebe0-486c-939a-0696136b1066" />
+<img width="60%" alt="orgel_FireDPT_F002A_8" src="https://github.com/user-attachments/assets/300119dc-ea66-4198-84b7-e169788ad8be" />
   <br>
-  <em>▲ orgel_SW_F002A_16_FireDPT_BTL 回路図</em>
-  <br>
-  <br>
-<img width="45%" alt="oregl_SW_F002A_8_FireDPT" src="https://github.com/user-attachments/assets/06bbf99d-2b9a-443f-89d2-743dbe4311c0" />
-  <br>
-  <em>▲ orgel_SW_F002A_16_FireDPT 回路図</em>
+  <em>▲ orgel_FireDPT_F002A_8_BTL 回路図</em>
   <br>
   <br>
 </p>
@@ -80,32 +86,19 @@ Welcome to the PUYA_orgel_FireDPT wiki!
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-<img width="45%" alt="orgel_F002A_8_FireDPT_BTL_pb" src="https://github.com/user-attachments/assets/436ab632-0079-46be-ae42-ef5d8e606776" />
+<img width="60%" alt="orgel_F002A_8_BTL (1)" src="https://github.com/user-attachments/assets/29daabcc-8c63-4b0f-9301-9767e27a8333" />
   <br>
-  <em>▲ 基板レイアウト例 BTL出力（ユニバーサル基板）</em>
+  <em>▲ 基板レイアウト例（上 EasyEDA画面 / 下 3Dイメージ）</em>
   <br>
   <br>
-<img width="45%" alt="oregl_F002A_8_FireDPT_pb" src="https://github.com/user-attachments/assets/0393de17-5409-4094-b46d-e6b96391250e" />
+<img width="60%" alt="orgel_F002A_8_BTL (2)" src="https://github.com/user-attachments/assets/76160341-ee72-4e91-8201-4d8adf0235f3" />
   <br>
-  <em>▲ 基板レイアウト例 シングル出力（ユニバーサル基板）</em>
+  <em>▲ 基板レイアウト裏面（ メッシュGND仕様 ）</em>
   <br>
   <br>
 </p>
 
-### 💡 プロトタイプでサイレン効果音の再現を試聴
-<p align="center">
-<a href="https://youtu.be/-GacraAl8ZE?si=DvYdTlL08Wlu0KR4">
-<img width="45%" alt="251226_FireDPT" src="https://github.com/user-attachments/assets/17033138-ca19-4918-947d-abf9f2878fb0" />
-  <br>
-  <em>▲ ココをクリックして試聴、「糸魚川に春よ来い 2026」動作確認 ↗</em></a>
-  <br>
-  <br>
-<img width="45%" alt="251230_FireDPT_cost" src="https://github.com/user-attachments/assets/7d62af55-f367-4e63-be07-3c55364e4636" />
-  <br>
-  <em>▲ 仮に、コスト計算してみた（2025年12月）</em></a>
-  <br>
-  <br>
-</p>
+---
 
 ## 🔄 改訂履歴 (Change Log)
 
@@ -113,10 +106,11 @@ Welcome to the PUYA_orgel_FireDPT wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
+- **2026/10/25**: v1.0.4 新版の回路図・基板レイアウト例を追加更新 評価版として公開、作業中案内を削除
 - **2026/10/24**: v1.0.3 `orgel1_4_261018/orgel_FireDPT_F002A_8/main.c及びcnf.bat`を改修 ピン割り当て変更
 - **2026/10/24**: v1.0.2 `orgel1_4_261018/apl_SW_FireDPT`を新版用に改修 IMA-ADPCMに対応
 - **2026/10/24**: v1.0.1 作業中告知、作業用フォルダ `orgel1_4_261018/`を追加、wiki/Homeのフォルダ構成を修正
-- **2026/10/24**: v1.0.0 （GitHub開始時、安定版） 2026/3/15 「糸魚川に春よ来い 2026」プロジェクト
+- **2026/10/24**: v1.0.0 （GitHub開始時、安定版） 2026/10/11 ＰＵＹＡ電子オルゴールで鳴り物おもちゃ修理
 
 </details>
 
@@ -126,4 +120,5 @@ Welcome to the PUYA_orgel_FireDPT wiki!
 *※外部サイトは Ctrl（MacはCmd）キーを押しながらクリックすると別タブで開けます。*
 
 - **開発者ブログ**: [ＰＵＹＡ電子オルゴールVer1_4（効果音発声） ↗](https://tutujith.blog.fc2.com/blog-entry-987.html)
-- **開発環境・基板設計ツール**: Keil MDK uVision5 / Fritzing Version 0.9.4
+- **開発環境・基板設計ツール**: Keil MDK uVision5 / EasyEDA STD / JLCPCB
+- **EasyEDA チュートリアル**: [ 日本語での導入チュートリアル ↗ ](https://youtu.be/f1jv_B2dU3c?si=TX5pJxuUM355UPdr)
